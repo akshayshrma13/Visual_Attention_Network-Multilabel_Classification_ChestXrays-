@@ -1,0 +1,129 @@
+{
+    "summary": {
+        "mean_test_auroc": 0.7082,
+        "evaluation_threshold": 0.5,
+        "notes": "Test-set metrics from the executed run captured in VAN_CheXray.ipynb (NIH Chest X-ray sample via KaggleHub, 15-label multi-hot setup). See Project_REPORT_VAN.pdf for full methodology and discussion."
+    },
+    "per_class": {
+        "Infiltration": {
+            "AUROC": 0.6338,
+            "Accuracy": 0.7121,
+            "Precision": 0.2796,
+            "Recall": 0.4497,
+            "F1": 0.344813,
+            "Average_Precision": 0.2658
+        },
+        "Effusion": {
+            "AUROC": 0.7489,
+            "Accuracy": 0.6337,
+            "Precision": 0.2094,
+            "Recall": 0.7969,
+            "F1": 0.331652,
+            "Average_Precision": 0.2534
+        },
+        "Atelectasis": {
+            "AUROC": 0.7296,
+            "Accuracy": 0.6845,
+            "Precision": 0.1985,
+            "Recall": 0.6417,
+            "F1": 0.303207,
+            "Average_Precision": 0.2105
+        },
+        "Nodule": {
+            "AUROC": 0.563,
+            "Accuracy": 0.6435,
+            "Precision": 0.0638,
+            "Recall": 0.431,
+            "F1": 0.111147,
+            "Average_Precision": 0.0627
+        },
+        "Mass": {
+            "AUROC": 0.6656,
+            "Accuracy": 0.6702,
+            "Precision": 0.08,
+            "Recall": 0.5455,
+            "F1": 0.139536,
+            "Average_Precision": 0.1047
+        },
+        "Pneumothorax": {
+            "AUROC": 0.6983,
+            "Accuracy": 0.5312,
+            "Precision": 0.0719,
+            "Recall": 0.8,
+            "F1": 0.131942,
+            "Average_Precision": 0.1053
+        },
+        "Consolidation": {
+            "AUROC": 0.7644,
+            "Accuracy": 0.6586,
+            "Precision": 0.0868,
+            "Recall": 0.7,
+            "F1": 0.154448,
+            "Average_Precision": 0.111
+        },
+        "Cardiomegaly": {
+            "AUROC": 0.718,
+            "Accuracy": 0.664,
+            "Precision": 0.0391,
+            "Recall": 0.6522,
+            "F1": 0.073777,
+            "Average_Precision": 0.0516
+        },
+        "Emphysema": {
+            "AUROC": 0.7339,
+            "Accuracy": 0.7816,
+            "Precision": 0.0569,
+            "Recall": 0.5185,
+            "F1": 0.102547,
+            "Average_Precision": 0.0596
+        },
+        "Edema": {
+            "AUROC": 0.8178,
+            "Accuracy": 0.844,
+            "Precision": 0.1,
+            "Recall": 0.5806,
+            "F1": 0.170614,
+            "Average_Precision": 0.1705
+        },
+        "Pleural_Thickening": {
+            "AUROC": 0.6967,
+            "Accuracy": 0.59,
+            "Precision": 0.0343,
+            "Recall": 0.64,
+            "F1": 0.06511,
+            "Average_Precision": 0.0818
+        },
+        "No Finding": {
+            "AUROC": 0.7176,
+            "Accuracy": 0.6729,
+            "Precision": 0.7015,
+            "Recall": 0.6865,
+            "F1": 0.693919,
+            "Average_Precision": 0.7405
+        },
+        "Hernia": {
+            "AUROC": 0.7536,
+            "Accuracy": 0.9376,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0,
+            "Average_Precision": 0.0071
+        },
+        "Pneumonia": {
+            "AUROC": 0.6759,
+            "Accuracy": 0.8119,
+            "Precision": 0.0193,
+            "Recall": 0.3333,
+            "F1": 0.036487,
+            "Average_Precision": 0.0178
+        },
+        "Fibrosis": {
+            "AUROC": 0.7059,
+            "Accuracy": 0.6061,
+            "Precision": 0.0333,
+            "Recall": 0.7143,
+            "F1": 0.063633,
+            "Average_Precision": 0.0645
+        }
+    }
+}
